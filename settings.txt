@@ -1,1 +1,1 @@
-max_hours=4
+max_hours=2
